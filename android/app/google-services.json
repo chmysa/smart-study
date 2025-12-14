@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "965768684036",
+    "project_id": "studymaster-a4d15",
+    "storage_bucket": "studymaster-a4d15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:965768684036:android:6bd5c18777200d25d90b51",
+        "android_client_info": {
+          "package_name": "com.example.stydymaster"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBewJ4CeS_vdif2c0j_WY1mP9UT0dOfXtA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
